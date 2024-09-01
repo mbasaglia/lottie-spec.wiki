@@ -40,4 +40,4 @@ You can add / update an alias like so:
 tools/mike alias -u 1.2 latest
 ```
 
-This will need to be created and pushed manually.
+The workflow [Tag Latest](https://github.com/lottie/lottie-spec/actions/workflows/tag-latest.yml) can be triggered on a tag to mark it as the latest version.
